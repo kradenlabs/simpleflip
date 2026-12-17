@@ -1,0 +1,2 @@
+# Editor design
+Use solid charcoal (#242529), a darker workspace and mint (#70efc3) for active controls. Compact rounded buttons use 10px corners, 8px gaps and a 4px spacing grid. Local Nunito Sans gives friendly rounded labels at 13–16px. Keep the stage central, with a scrolling library and timeline. On phones use a horizontal library. Use short fades and respect reduced motion. Character colors belong to the artwork.

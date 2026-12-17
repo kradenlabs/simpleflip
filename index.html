@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SimpleFlip • Animation Studio</title>
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><img src="logo.svg" alt=""><strong>SimpleFlip</strong><i></i><input id="name" value="Beach Party" maxlength="40" aria-label="Project name"><button id="rename" data-i="pen" title="Rename project"></button><span class="grow"></span><button id="undo" data-i="undo" title="Undo (Ctrl Z)"></button><button id="redo" data-i="redo" title="Redo (Ctrl Y)"></button><i></i><button id="help" title="How to animate" data-i="help"></button><button id="export" class="primary" data-i="download">Export</button></header>
+<main>
+<aside><nav id="tabs"></nav><section class="scroll" id="library"></section></aside>
+<article>
+<div class="bar" id="tools">
+<button id="move" class="on" data-i="move" title="Select and move"></button><button id="hand" data-i="hand" title="Pan stage"></button><button id="text" data-i="text" title="Add text"></button><i></i>
+<button id="duplicate" data-i="copy" title="Duplicate"></button><button id="flip" data-i="flip" title="Flip horizontally"></button><button id="delete" data-i="trash" title="Delete selection"></button>
+<span class="grow"></span><button id="minus" data-i="minus" title="Zoom out"></button><button id="zoom" title="Reset view">100%</button><button id="plus" data-i="plus" title="Zoom in"></button><i></i><button id="fit" data-i="fit" title="Full screen"></button></div>
+<div id="workspace"><div id="stage"><svg id="picture" viewBox="0 0 960 540"></svg><div id="box" hidden><b></b><b></b><b></b><b></b><em data-i="rotate"></em></div></div></div>
+</article>
+</main>
+<footer>
+<div class="bar" id="transport"><button id="start" data-i="start" title="Go to start"></button><button id="play" class="primary" data-i="play" title="Play (Space)"></button><button id="end" data-i="end" title="Go to end"></button><button id="loop" class="on" data-i="loop" title="Loop playback"></button><i></i><output id="time"></output><button id="duration" title="Change duration"></button><span class="grow"></span><button id="key" data-i="key">Add keyframe</button><i></i><button id="tween" data-i="spark">Auto tween<span></span></button></div>
+<div id="timeline"><div id="ruler"></div><div class="scroll" id="tracks"></div><div id="needle"></div></div>
+</footer>
+<dialog><form method="dialog"><button class="close" data-i="close" title="Close"></button></form><div id="contents"></div></dialog>
+<script src="art.js"></script><script src="scenes.js"></script><script src="app.js"></script>
+</body></html>

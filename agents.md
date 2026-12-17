@@ -1,0 +1,2 @@
+# SimpleFlip
+Keep index.html directly usable over file URLs. Use plain CSS and classic scripts with no runtime fetches. art.js contains original vector assets, scenes.js builds backgrounds and app.js manages timeline state and SVG export. Keep the exported interpolation consistent with sample(). Run node check.cjs with Playwright and Chrome installed. PW_DIR can point to a Playwright module. Check preview.png and mobile.png.

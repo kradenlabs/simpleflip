@@ -1,0 +1,6 @@
+.npm-temp/
+*.tgz
+*.zip
+node_modules/
+preview.png
+mobile.png
